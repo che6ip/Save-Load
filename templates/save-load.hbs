@@ -1,0 +1,72 @@
+<div class="save-load-body">
+  <header class="save-load-header">
+    <p class="notes">{{localize "SAVELOAD.WorldInfo"}}: <strong>{{worldTitle}}</strong></p>
+    <p class="notes save-load-dir">{{dir}}</p>
+  </header>
+
+  {{#if error}}
+  <p class="notification error save-load-error">{{error}}</p>
+  {{/if}}
+
+  <fieldset class="save-load-new" {{#if busy}}disabled{{/if}}>
+    <legend>{{localize "SAVELOAD.NewSave"}}</legend>
+    <div class="form-group">
+      <label for="save-load-label">{{localize "SAVELOAD.Label"}}</label>
+      <div class="form-fields">
+        <input id="save-load-label" type="text" name="label" maxlength="60" autocomplete="off"
+               placeholder="{{localize "SAVELOAD.LabelPlaceholder"}}" value="{{labelDraft}}">
+      </div>
+    </div>
+    <label class="checkbox">
+      <input type="checkbox" name="includeChat" {{checked includeChat}}>
+      {{localize "SAVELOAD.IncludeChat"}}
+    </label>
+    <button type="button" data-action="save" class="bright" {{#if busy}}disabled{{/if}}>
+      <i class="fa-solid fa-floppy-disk"></i> {{localize "SAVELOAD.Save"}}
+    </button>
+  </fieldset>
+
+  <section class="save-load-slots">
+    <header class="save-load-slots-header">
+      <h3>{{localize "SAVELOAD.Slots"}}</h3>
+      <button type="button" data-action="refresh" {{#if busy}}disabled{{/if}} data-tooltip="{{localize "SAVELOAD.Refresh"}}">
+        <i class="fa-solid fa-rotate"></i>
+      </button>
+    </header>
+
+    {{#if loading}}
+      <p class="notes save-load-loading"><i class="fa-solid fa-spinner fa-spin"></i> {{localize "SAVELOAD.LoadingSlots"}}</p>
+    {{else if slots.length}}
+      <ol class="save-load-list">
+        {{#each slots as |slot|}}
+        <li class="save-load-slot" data-slot="{{slot.file}}">
+          <div class="save-load-slot-info">
+            <strong class="save-load-slot-label">
+              {{#if slot.autosave}}<span class="save-load-badge">{{localize "SAVELOAD.AutosaveBadge"}}</span>{{/if}}
+              {{slot.label}}
+            </strong>
+            <span class="notes save-load-slot-date">{{slot.dateLabel}}</span>
+          </div>
+          <div class="save-load-slot-actions">
+            <button type="button" data-action="load" data-slot="{{slot.file}}" {{#if ../busy}}disabled{{/if}}>
+              <i class="fa-solid fa-clock-rotate-left"></i> {{localize "SAVELOAD.Load"}}
+            </button>
+            <button type="button" class="icon" data-action="delete" data-slot="{{slot.file}}"
+                    {{#if ../busy}}disabled{{/if}} data-tooltip="{{localize "SAVELOAD.DeleteButton"}}">
+              <i class="fa-solid fa-trash"></i>
+            </button>
+          </div>
+        </li>
+        {{/each}}
+      </ol>
+    {{else}}
+      <p class="notes">{{localize "SAVELOAD.NoSlots"}}</p>
+    {{/if}}
+  </section>
+
+  {{#if busy}}
+  <footer class="save-load-footer">
+    <p class="save-load-status"><i class="fa-solid fa-spinner fa-spin"></i> {{status}}</p>
+  </footer>
+  {{/if}}
+</div>

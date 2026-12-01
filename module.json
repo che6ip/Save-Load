@@ -1,0 +1,40 @@
+{
+  "id": "save-load",
+  "title": "Save / Load",
+  "description": "World state save slots stored inside the world folder. A GM can snapshot the world documents from the Escape menu, then roll the world back to a previous snapshot. Save slots can be permanently erased. Documents are restored through Foundry's document APIs; users, world settings, fog of war and asset files are not included.",
+  "version": "0.4.0",
+  "url": "https://github.com/che6ip/Save-Load",
+  "manifest": "https://github.com/che6ip/Save-Load/releases/latest/download/module.json",
+  "download": "https://github.com/che6ip/Save-Load/releases/latest/download/module.zip",
+  "bugs": "https://github.com/che6ip/Save-Load/issues",
+  "readme": "https://github.com/che6ip/Save-Load/blob/main/README.md",
+  "authors": [
+    {
+      "name": "Save/Load contributors"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.371",
+    "maximum": "14"
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/save-load.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "ru",
+      "name": "Русский",
+      "path": "lang/ru.json"
+    }
+  ],
+  "flags": {}
+}

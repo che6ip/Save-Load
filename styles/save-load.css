@@ -1,0 +1,154 @@
+.save-load .window-content {
+  padding: 0;
+}
+
+.save-load-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  overflow-y: auto;
+}
+
+.save-load-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.save-load-header p {
+  margin: 0;
+}
+
+.save-load-dir {
+  font-family: var(--font-monospace, monospace);
+  font-size: var(--font-size-11, 11px);
+  opacity: 0.7;
+  word-break: break-all;
+}
+
+.save-load-error {
+  margin: 0;
+  padding: 0.5rem;
+}
+
+.save-load-new {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0.5rem 0.75rem 0.75rem;
+}
+
+.save-load-new .form-group {
+  margin: 0;
+}
+
+.save-load-new button {
+  align-self: flex-start;
+}
+
+.save-load-slots {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.save-load-slots-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.save-load-slots-header h3 {
+  margin: 0;
+  border: none;
+}
+
+.save-load-slots-header button {
+  flex: 0 0 auto;
+  width: auto;
+}
+
+.save-load-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.save-load-slot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.4rem 0.55rem;
+  border: 1px solid var(--color-border-light-tertiary, #7a7a7a);
+  border-radius: 4px;
+  background: var(--color-cool-5, rgba(0, 0, 0, 0.05));
+}
+
+.save-load-slot-info {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.save-load-slot-label {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.save-load-badge {
+  flex: 0 0 auto;
+  padding: 0 0.3rem;
+  border: 1px solid var(--color-border-light-tertiary, #7a7a7a);
+  border-radius: 3px;
+  font-size: var(--font-size-10, 10px);
+  font-weight: normal;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  opacity: 0.75;
+}
+
+.save-load-slot-date {
+  font-size: var(--font-size-11, 11px);
+  opacity: 0.75;
+}
+
+.save-load-slot-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex: 0 0 auto;
+}
+
+.save-load-slot-actions button {
+  width: auto;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.save-load-slot-actions button.icon {
+  width: 2rem;
+  padding: 0 0.35rem;
+}
+
+.save-load-loading,
+.save-load-footer {
+  margin: 0;
+}
+
+.save-load-status {
+  margin: 0;
+  padding: 0.35rem 0;
+  font-size: var(--font-size-12, 12px);
+  opacity: 0.85;
+}

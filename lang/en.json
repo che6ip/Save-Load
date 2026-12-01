@@ -1,0 +1,99 @@
+{
+  "SAVELOAD": {
+    "MenuLabel": "Save / Load",
+    "Title": "Save / Load — World States",
+    "WorldInfo": "World",
+    "AutosaveLabel": "Autosave {number}",
+    "AutosaveBadge": "auto",
+    "AutosaveLabelGeneric": "Autosave",
+    "NewSave": "Create a save",
+    "Label": "Name",
+    "LabelPlaceholder": "For example: Before the battle",
+    "IncludeChat": "Include the chat log",
+    "Save": "Save world state",
+    "DefaultLabel": "Save {date}",
+    "AutoLabel": "Auto backup {date}",
+    "Slots": "Saved states",
+    "Refresh": "Refresh the list",
+    "Load": "Load",
+    "HideButton": "Hide from the list",
+    "DeleteButton": "Delete permanently",
+    "NoSlots": "There are no saves yet. Create the first one above.",
+    "LoadingSlots": "Reading the save folder...",
+    "Status": {
+      "Saving": "Saving the world state...",
+      "Reading": "Reading the save file...",
+      "Backup": "Creating a safety backup...",
+      "Loading": "Applying the saved state...",
+      "Applying": "Restoring {document}..."
+    },
+    "Notifications": {
+      "Saved": "Save \"{label}\" created: {path}",
+      "SaveFailed": "Could not create the save: {message}",
+      "LoadFailed": "Could not load the save: {message}",
+      "BackupCreated": "Safety backup created: {path}",
+      "Loaded": "World state restored. Reloading...",
+      "Reload": "The GM restored an earlier world state. The page will reload.",
+      "Hidden": "The save is hidden from the list. The file remains on disk: {dir}/{file}",
+      "HideFailed": "Could not hide the save: {message}",
+      "Erased": "Save \"{label}\" permanently deleted. The snapshot data is destroyed.",
+      "EraseFailed": "Could not delete the save: {message}"
+    },
+    "Confirm": {
+      "Title": "Load a saved state",
+      "Question": "The current world documents will be replaced with the saved state.",
+      "Slot": "Save: {label}",
+      "Counts": "Created: {date}. Contents: {counts}.",
+      "AutoBackup": "A safety backup of the current state is created automatically before loading.",
+      "NoAutoBackup": "Automatic backup is disabled: the current world state will not be saved before loading.",
+      "Load": "Restore",
+      "Cancel": "Cancel"
+    },
+    "Hide": {
+      "Title": "Hide a save",
+      "Question": "Hide the save \"{label}\" from the list?",
+      "Note": "The file stays on disk. Foundry modules cannot delete files; remove it manually from the world folder if needed.",
+      "LegacyNote": "This save was created in the old JSON format, which Foundry does not allow to overwrite. It will be hidden from the list and stay on disk: {dir}/{file}"
+    },
+    "Delete": {
+      "Title": "Delete a save",
+      "Question": "Permanently delete the save \"{label}\"?",
+      "Note": "The snapshot contents will be destroyed and cannot be recovered. Foundry modules cannot remove files, so the file is replaced by a one-byte placeholder that the module ignores.",
+      "Confirm": "Delete permanently"
+    },
+    "Errors": {
+      "NotSnapshot": "The selected file is not a Save/Load snapshot.",
+      "FormatTooNew": "The snapshot was created by a newer version of the module.",
+      "WorldMismatch": "The snapshot belongs to world \"{expected}\", but the current world is \"{current}\".",
+      "SlotNotFound": "Save slot not found.",
+      "ListFailed": "Could not read the save folder: {message}"
+    },
+    "Settings": {
+      "AutoBackup": {
+        "Name": "Automatic backup before loading",
+        "Hint": "Create a safety snapshot of the current world before every load. Disabled by default."
+      },
+      "Autosave": {
+        "Name": "Periodic autosave",
+        "Hint": "Automatically save the world state into three rotating slots while the game is running. The chat log is not included."
+      },
+      "AutosaveInterval": {
+        "Name": "Autosave interval (minutes)",
+        "Hint": "How often the periodic autosave runs. Default is 15 minutes."
+      }
+    },
+    "Documents": {
+      "Folder": "folders",
+      "Actor": "actors",
+      "Item": "items",
+      "Scene": "scenes",
+      "JournalEntry": "journal entries",
+      "Macro": "macros",
+      "RollTable": "roll tables",
+      "Playlist": "playlists",
+      "Cards": "card stacks",
+      "Combat": "combats",
+      "ChatMessage": "chat messages"
+    }
+  }
+}
