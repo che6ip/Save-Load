@@ -7,8 +7,6 @@
 ![Версия](https://img.shields.io/badge/version-0.4.0-blue)
 ![Языки](https://img.shields.io/badge/languages-EN_%7C_RU-green)
 
-**English version:** [README.md](README.md)
-
 ---
 
 ## Обзор
